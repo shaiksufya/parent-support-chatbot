@@ -1,0 +1,11 @@
+{
+  "name": "parent-chatbot-system",
+  "version": "1.0.0",
+  "description": "Parent Verification and Student Information Chatbot System",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "init-db": "cd backend && npm run init-db && npm run seed",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev"
+  }
+}
